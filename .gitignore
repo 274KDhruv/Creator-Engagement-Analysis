@@ -1,0 +1,14 @@
+# Ignore virtual environments
+insta-ai-env/
+venv/
+env/
+
+# Python cache and bytecode
+__pycache__/
+*.pyc
+
+# Environment files
+.env
+
+# macOS metadata
+.DS_Store
